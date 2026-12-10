@@ -1,0 +1,215 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 520" fill="none" role="img" aria-label="Схематичный огнетушитель СЭЙВ">
+  <defs>
+    <!-- Мягкое фирменное свечение на фоне -->
+    <radialGradient id="bgGlow" cx="54%" cy="52%" r="48%">
+      <stop offset="0%" stop-color="#8353E7" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#E5484D" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#191919" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Схематичная матовая заливка баллона (без фотореалистичных бликов) -->
+    <linearGradient id="tankFill" x1="168" y1="126" x2="332" y2="462" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#351D22"/>
+      <stop offset="45%" stop-color="#27191E"/>
+      <stop offset="100%" stop-color="#1D1A22"/>
+    </linearGradient>
+
+    <!-- Тонкая акцентная грань слева на корпусе -->
+    <linearGradient id="tankRim" x1="168" y1="140" x2="210" y2="140" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F2555A" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#F2555A" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Заливка шильдика с логотипом -->
+    <linearGradient id="labelFill" x1="190" y1="204" x2="310" y2="394" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E1E24" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#17171C" stop-opacity="0.96"/>
+    </linearGradient>
+
+    <!-- Тонкий градиент ручки/рычагов -->
+    <linearGradient id="leverFill" x1="252" y1="30" x2="378" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F2555A" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#8353E7" stop-opacity="0.16"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 1. ЧЕРТЁЖНЫЙ ФОН: ореол, оси, метки привязки -->
+  <ellipse cx="246" cy="276" rx="190" ry="205" fill="url(#bgGlow)"/>
+
+  <!-- Тонкое окружное кольцо и пунктирные оси -->
+  <g stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1">
+    <circle cx="250" cy="288" r="172" stroke-dasharray="4 6"/>
+    <line x1="250" y1="22" x2="250" y2="496" stroke-dasharray="3 7"/>
+    <line x1="56" y1="288" x2="424" y2="288" stroke-dasharray="3 7"/>
+  </g>
+
+  <!-- Угловые инженерные крестики -->
+  <g stroke="#8353E7" stroke-opacity="0.55" stroke-width="1.3" stroke-linecap="round">
+    <path d="M 64 78 H 76 M 70 72 V 84"/>
+    <path d="M 384 146 H 396 M 390 140 V 152"/>
+    <path d="M 64 456 H 76 M 70 450 V 462"/>
+    <path d="M 384 456 H 396 M 390 450 V 462"/>
+  </g>
+
+  <!-- Размерная выноска справа (инженерная эстетика) -->
+  <g stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1" stroke-linecap="round">
+    <line x1="362" y1="130" x2="362" y2="458"/>
+    <line x1="356" y1="130" x2="368" y2="130"/>
+    <line x1="356" y1="458" x2="368" y2="458"/>
+    <line x1="358" y1="204" x2="362" y2="204"/>
+    <line x1="358" y1="394" x2="362" y2="394"/>
+  </g>
+  <g fill="#FFFFFF" fill-opacity="0.34" font-family="Manrope, -apple-system, sans-serif" font-size="10" font-weight="600" letter-spacing="1.6">
+    <text x="373" y="298" transform="rotate(-90 373 298)" text-anchor="middle">ОП-4 · СП 484</text>
+  </g>
+
+  <!-- Опорная тень под баллоном -->
+  <ellipse cx="250" cy="472" rx="96" ry="12" fill="#000000" fill-opacity="0.35"/>
+  <ellipse cx="250" cy="472" rx="96" ry="12" stroke="#8353E7" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="4 5"/>
+
+  <!-- 2. ШЛАНГ И РАСТРУБ (слева) -->
+  <!-- Тело шланга -->
+  <path d="M 222 86
+           C 158 86, 122 128, 122 206
+           L 122 352"
+        stroke="#22222A" stroke-width="20" stroke-linecap="round"/>
+  <path d="M 222 86
+           C 158 86, 122 128, 122 206
+           L 122 352"
+        stroke="#D8D6E4" stroke-width="2.1" stroke-linecap="round" fill="none"
+        stroke-dasharray="none" opacity="0"/>
+
+  <!-- Внешний и внутренний контур шланга (схематичный чертёжный рукав) -->
+  <path d="M 222 76 C 152 76, 112 122, 112 206 L 112 354"
+        stroke="#E4E3EE" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 222 96 C 164 96, 132 134, 132 206 L 132 354"
+        stroke="#E4E3EE" stroke-width="2" stroke-linecap="round"/>
+  <!-- Пунктирная осевая линия внутри шланга -->
+  <path d="M 214 86 C 158 86, 122 128, 122 206 L 122 346"
+        stroke="#8353E7" stroke-opacity="0.55" stroke-width="1.2" stroke-dasharray="5 5" stroke-linecap="round"/>
+
+  <!-- Хомут-фиксатор шланга к корпусу -->
+  <rect x="106" y="304" width="32" height="20" rx="4" fill="#23232C" stroke="#E4E3EE" stroke-width="1.8"/>
+  <line x1="138" y1="314" x2="168" y2="314" stroke="#E4E3EE" stroke-width="2"/>
+  <circle cx="152" cy="314" r="2.5" fill="#8353E7"/>
+
+  <!-- Кольцо сочленения и конусный раструб -->
+  <rect x="108" y="352" width="28" height="14" rx="3" fill="#282832" stroke="#E4E3EE" stroke-width="1.8"/>
+  <path d="M 110 366 L 134 366 L 150 434 C 150 440, 137 444, 122 444 C 107 444, 94 440, 94 434 Z"
+        fill="#22222A" stroke="#E4E3EE" stroke-width="2" stroke-linejoin="round"/>
+  <ellipse cx="122" cy="434" rx="28" ry="6.5" fill="#1A1A22" stroke="#E4E3EE" stroke-width="1.6"/>
+  <line x1="117" y1="372" x2="108" y2="424" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1.2" stroke-linecap="round"/>
+
+  <!-- 3. ЗАПОРНО-ПУСКОВОЕ УСТРОЙСТВО, РЫЧАГИ, ЧЕКА И МАНОМЕТР -->
+  <!-- Нижняя ручка переноски -->
+  <path d="M 272 78 L 368 106 C 374 108, 376 113, 373 117 C 370 120, 364 120, 358 117 L 268 92 Z"
+        fill="#23232C" stroke="#E4E3EE" stroke-width="2" stroke-linejoin="round"/>
+
+  <!-- Верхний пусковой рычаг (акцентный красный контур) -->
+  <path d="M 244 58 L 352 34 C 362 32, 370 35, 372 41 C 373 45, 369 49, 362 51 L 268 72 L 244 72 Z"
+        fill="url(#leverFill)" stroke="#F2555A" stroke-width="2.2" stroke-linejoin="round"/>
+  <circle cx="282" cy="60" r="3.2" fill="#191919" stroke="#F2555A" stroke-width="1.8"/>
+
+  <!-- Кольцо предохранительной чеки -->
+  <circle cx="308" cy="76" r="17" stroke="#8353E7" stroke-width="2.2"/>
+  <circle cx="308" cy="76" r="12" stroke="#8353E7" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="274" y1="76" x2="291" y2="76" stroke="#8353E7" stroke-width="2"/>
+
+  <!-- Клапанный блок и горловина -->
+  <rect x="222" y="72" width="18" height="26" rx="3" fill="#23232C" stroke="#E4E3EE" stroke-width="1.8"/>
+  <rect x="236" y="64" width="32" height="44" rx="4" fill="#262630" stroke="#E4E3EE" stroke-width="2"/>
+  <!-- Горловина баллона -->
+  <path d="M 226 108 H 274 V 124 H 226 Z" fill="#2C1D22" stroke="#F2555A" stroke-width="2" stroke-linejoin="round"/>
+  <line x1="234" y1="116" x2="266" y2="116" stroke="#F2555A" stroke-opacity="0.45" stroke-width="1.2"/>
+
+  <!-- Схематичный манометр -->
+  <circle cx="258" cy="88" r="19" fill="#1B1B22" stroke="#E4E3EE" stroke-width="2.2"/>
+  <circle cx="258" cy="88" r="14.5" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1"/>
+  <!-- Сектора шкалы: красный — зелёный — красный -->
+  <path d="M 247 86 A 11.5 11.5 0 0 1 253 77.6" stroke="#F2555A" stroke-width="3" stroke-linecap="round"/>
+  <path d="M 255.2 77 A 11.5 11.5 0 0 1 264.5 78.6" stroke="#38D399" stroke-width="3" stroke-linecap="round"/>
+  <path d="M 266.8 80.5 A 11.5 11.5 0 0 1 269.2 87" stroke="#F2555A" stroke-width="3" stroke-linecap="round"/>
+  <!-- Стрелка манометра (в зелёной зоне) -->
+  <line x1="258" y1="90" x2="262" y2="79" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/>
+  <circle cx="258" cy="90" r="2.6" fill="#FFFFFF"/>
+
+  <!-- 4. КОРПУС БАЛЛОНА (схематичная техническая графика) -->
+  <path d="M 168 176
+           C 168 140, 198 124, 250 124
+           C 302 124, 332 140, 332 176
+           L 332 436
+           C 332 452, 316 462, 250 462
+           C 184 462, 168 452, 168 436
+           Z"
+        fill="url(#tankFill)" stroke="#F2555A" stroke-width="2.6" stroke-linejoin="round"/>
+
+  <!-- Плоская акцентная вертикальная грань (схематичный объём без глянца) -->
+  <path d="M 171 178 C 171 146, 192 132, 212 129 L 212 456 C 184 453, 171 445, 171 434 Z"
+        fill="url(#tankRim)"/>
+
+  <!-- Внутренний чертёжный контур и конструктивные линии баллона -->
+  <path d="M 176 178 C 176 148, 202 133, 250 133 C 298 133, 324 148, 324 178"
+        stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <!-- Линия плеча (переход купола в цилиндр) -->
+  <line x1="169" y1="178" x2="331" y2="178" stroke="#F2555A" stroke-opacity="0.35" stroke-width="1.2"/>
+  <!-- Внутренняя пунктирная сифонная трубка (верх и низ, обходит шильдик) -->
+  <line x1="250" y1="126" x2="250" y2="196" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.4" stroke-dasharray="4 4"/>
+  <line x1="250" y1="402" x2="250" y2="444" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.4" stroke-dasharray="4 4"/>
+  <!-- Завальцованный нижний обод -->
+  <path d="M 168 426 C 188 435, 312 435, 332 426" stroke="#F2555A" stroke-opacity="0.65" stroke-width="1.6"/>
+  <path d="M 168 436 C 188 446, 312 446, 332 436" stroke="#F2555A" stroke-opacity="0.9" stroke-width="2"/>
+
+  <!-- 5. ФИРМЕННАЯ ПЛАШКА С ЛОГОТИПОМ «СЭЙВ» -->
+  <rect x="188" y="204" width="124" height="190" rx="14"
+        fill="url(#labelFill)" stroke="#FFFFFF" stroke-opacity="0.32" stroke-width="1.5"/>
+
+  <!-- Фиолетовые угловые засечки на шильдике -->
+  <g stroke="#8353E7" stroke-width="2" stroke-linecap="round">
+    <path d="M 196 212 H 204 M 196 212 V 220"/>
+    <path d="M 304 212 H 296 M 304 212 V 220"/>
+    <path d="M 196 386 H 204 M 196 386 V 378"/>
+    <path d="M 304 386 H 296 M 304 386 V 378"/>
+  </g>
+
+  <!-- Оригинальный логотип «СЭЙВ» (точный вектор) -->
+  <g transform="translate(194, 214) scale(0.56)">
+    <!-- Треугольник с перекладиной -->
+    <g stroke="#FFFFFF" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round">
+      <polygon points="100,26 34,140 166,140"/>
+      <line x1="34" y1="110" x2="166" y2="110"/>
+    </g>
+    <!-- Надпись СЭЙВ -->
+    <g stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 74.5 159.2 A 11.8 11.8 0 1 0 74.5 172.8"/>
+      <path d="M 79.2 159.2 A 11.8 11.8 0 1 1 79.2 172.8"/>
+      <line x1="83.2" y1="166" x2="97" y2="166"/>
+      <polyline points="104.5,154.5 104.5,177.5 121.5,154.5 121.5,177.5"/>
+      <path d="M 108.5 147.8 A 5.2 4.4 0 0 0 117.5 147.8"/>
+      <path d="M 129.5 177.5 V 154.5 H 138.4 C 142.3 154.5 144.4 156.7 144.4 159.8 C 144.4 162.8 142.3 165.2 138.4 165.2 H 129.5"/>
+      <path d="M 138.4 165.2 H 139.4 C 143.7 165.2 146 167.8 146 171.3 C 146 175 143.6 177.5 139.4 177.5 H 129.5"/>
+    </g>
+  </g>
+
+  <!-- Разделитель и схематичные технические индексы под логотипом -->
+  <line x1="206" y1="330" x2="294" y2="330" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1"/>
+
+  <!-- Схематичные классы пожаров A B C E -->
+  <g font-family="Manrope, -apple-system, sans-serif" font-size="9.5" font-weight="700" text-anchor="middle">
+    <rect x="206" y="342" width="18" height="18" rx="4" fill="#8353E7" fill-opacity="0.2" stroke="#8353E7" stroke-opacity="0.7" stroke-width="1"/>
+    <text x="215" y="354.5" fill="#E9E4FF">A</text>
+
+    <rect x="229" y="342" width="18" height="18" rx="4" fill="#8353E7" fill-opacity="0.2" stroke="#8353E7" stroke-opacity="0.7" stroke-width="1"/>
+    <text x="238" y="354.5" fill="#E9E4FF">B</text>
+
+    <rect x="252" y="342" width="18" height="18" rx="4" fill="#8353E7" fill-opacity="0.2" stroke="#8353E7" stroke-opacity="0.7" stroke-width="1"/>
+    <text x="261" y="354.5" fill="#E9E4FF">C</text>
+
+    <rect x="275" y="342" width="18" height="18" rx="4" fill="#F2555A" fill-opacity="0.2" stroke="#F2555A" stroke-opacity="0.7" stroke-width="1"/>
+    <text x="284" y="354.5" fill="#FFD6D8">E</text>
+  </g>
+
+  <!-- Техническая подпись -->
+  <g fill="#FFFFFF" fill-opacity="0.38" font-family="Manrope, -apple-system, sans-serif" font-size="8.5" font-weight="600" letter-spacing="1.8" text-anchor="middle">
+    <text x="250" y="378">СИСТЕМЫ ПБ</text>
+  </g>
+</svg>
