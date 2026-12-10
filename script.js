@@ -110,3 +110,23 @@ if (form) {
     exitsEl.addEventListener('input', calculate);
     calculate();
 })();
+
+// Плавающая кнопка: прячем на первом экране, в калькуляторе, форме и футере, чтобы не перекрывать поля и кнопки
+(function () {
+    const sticky = document.querySelector('.sticky-cta');
+    if (!sticky || !('IntersectionObserver' in window)) return;
+
+    const hideZones = document.querySelectorAll('#top, #calc, #form, #contacts, footer');
+    if (!hideZones.length) return;
+
+    const visible = new Set();
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+            if (entry.isIntersecting) visible.add(entry.target);
+            else visible.delete(entry.target);
+        });
+        sticky.classList.toggle('is-hidden', visible.size > 0);
+    }, { threshold: 0.12 });
+
+    hideZones.forEach((el) => observer.observe(el));
+})();
